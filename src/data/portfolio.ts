@@ -145,32 +145,32 @@ export const PROJECTS: ProjectItem[] = [
     visualType: 'rag',
   },
   {
-    id: 'electronics-support-bot',
+    id: 'whatsapp-watch-autogen',
     index: '04',
-    title: 'Electronics Support Bot',
-    subtitle: '1000+ FAQs · Apple, Samsung, HP, Lenovo & Dell',
+    title: 'Watch Buy & Sell Bot',
+    subtitle: 'WhatsApp AutoGen Multi-Agent · Branded Watches',
     category: 'GenAI & LLMs',
     accent: '#7c5cff',
     secondaryAccent: '#22d3ee',
     tagline:
-      'Brand-aware RAG customer support chatbot trained on 1000+ electronics refurbishing FAQs with context-aware follow-ups.',
+      'WhatsApp AutoGen multi-agent bot for buying and selling branded watches with image support, DB-driven questions, and need/budget matching.',
     problem:
-      'Electronics refurbishing support teams handle high volumes of repetitive multi-brand questions across devices, warranties, and diagnostics.',
+      'Branded watch buyers and sellers on WhatsApp need guided qualification across watch images, preferences, and budget before matching relevant options.',
     solution:
-      'Built an AI-driven customer support chatbot trained on 1000+ FAQs covering Apple, Samsung, HP, Lenovo, and Dell using Python (Flask) and RAG.',
+      'Built an AutoGen multi-agent WhatsApp bot that first asks whether the user wants to buy or sell a branded watch, accepts watch images, and triggers agents to ask predefined database-backed questions to match the best options by need and budget.',
     architecture: [
-      '1000+ multi-brand FAQ knowledge ingestion & semantic indexing',
-      'RAG pipeline for factual, domain-specific support responses',
-      'Context-aware follow-up handling for smooth conversational flow',
-      'Python (Flask) backend orchestration with MongoDB Vector Search',
+      'Initial intent routing on WhatsApp: Buy Watch vs. Sell Watch flow',
+      'Image upload support for branded watches',
+      'AutoGen multi-agent orchestration asking predefined DB questions',
+      'Relevant watch matching based on user needs and budget',
     ],
     outcome:
-      'Delivered scalable, brand-aware AI customer support reducing manual effort and improving response quality.',
-    techStack: ['OpenAI LLMs', 'Python', 'Flask', 'MongoDB Atlas', 'Vector Search', 'RAG'],
+      'Automated buyer discovery and seller intake on WhatsApp with tailored watch recommendations based on need and budget.',
+    techStack: ['AutoGen', 'OpenAI LLMs', 'Python', 'WhatsApp API', 'Database', 'AI Agents'],
     metrics: [
-      { label: 'Knowledge', value: '1000+ FAQs' },
-      { label: 'Brands', value: '5 Major OEMs' },
-      { label: 'Backend', value: 'Flask + RAG' },
+      { label: 'Framework', value: 'AutoGen Agents' },
+      { label: 'Input', value: 'Text + Watch Images' },
+      { label: 'Matching', value: 'Need & Budget' },
     ],
     visualType: 'chatbot',
   },
@@ -289,36 +289,6 @@ export const PROJECTS: ProjectItem[] = [
       { label: 'Cloud', value: 'GCP · AWS · Azure' },
     ],
     visualType: 'agents',
-  },
-  {
-    id: 'whatsapp-watch-autogen',
-    index: '09',
-    title: 'Watch Buy & Sell Bot',
-    subtitle: 'WhatsApp AutoGen Multi-Agent · Branded Watches',
-    category: 'Meta & WhatsApp',
-    accent: '#f59e0b',
-    secondaryAccent: '#22c55e',
-    tagline:
-      'WhatsApp AutoGen multi-agent assistant for buying and selling branded watches with image support, DB-driven qualification, and budget matching.',
-    problem:
-      'Luxury and branded watch buyers and sellers on WhatsApp need tailored guidance, evaluating watch photos, condition, brand preferences, and budget before matching inventory.',
-    solution:
-      'Built an AutoGen multi-agent WhatsApp bot that first identifies whether the user wants to buy or sell a branded watch, accepts watch images, and triggers specialized agents that ask predefined database-backed questions to match the best options by need and budget.',
-    architecture: [
-      'Initial intent routing on WhatsApp: Buy Watch vs. Sell Watch flow',
-      'Image upload handling for branded watch identification and seller listings',
-      'AutoGen multi-agent orchestration triggered by user intent',
-      'Database-stored predefined qualification questions & budget/need matching',
-    ],
-    outcome:
-      'Automated end-to-end buyer discovery and seller intake on WhatsApp, delivering relevant watch recommendations tailored to user needs and budget.',
-    techStack: ['AutoGen', 'WhatsApp API', 'Python', 'OpenAI LLMs', 'Database', 'AI Agents'],
-    metrics: [
-      { label: 'Framework', value: 'AutoGen Agents' },
-      { label: 'Input', value: 'Text + Watch Images' },
-      { label: 'Matching', value: 'Need & Budget' },
-    ],
-    visualType: 'whatsapp',
   },
 ];
 
