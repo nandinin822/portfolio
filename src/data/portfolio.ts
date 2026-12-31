@@ -60,14 +60,14 @@ export const PROJECTS: ProjectItem[] = [
     solution:
       'Built a travel-hacking product concept that compares cash vs. loyalty points booking across Iberia, British Airways, and Qatar Airways ecosystems with smart recommendations (Book Now, Plan Ahead, Flightflix).',
     architecture: [
-      'Next.js & React frontend with TypeScript',
+      'Modern web frontend & planning interface',
       'Loyalty points vs. cash comparison engine',
       'FastAPI backend architecture',
       'Deployed across Vercel & Render workflows',
     ],
     outcome:
       'Secured 2nd Prize and prize money at the Becoming 10X Developers Hackathon organized by VKAPS x SUSTRAIAK Ventures.',
-    techStack: ['Next.js', 'React', 'TypeScript', 'FastAPI', 'Vercel', 'Render'],
+    techStack: ['FastAPI', 'Vercel', 'Render'],
     metrics: [
       { label: 'Award', value: '2nd Prize' },
       { label: 'Ecosystems', value: '3 Airlines' },
@@ -383,7 +383,6 @@ export const SKILL_GROUPS = [
     items: [
       'Python',
       'FastAPI & Flask',
-      'Next.js & React',
       'MongoDB Atlas & SQL (Basic)',
       'CockroachDB',
       'Pinecone & Qdrant',
@@ -490,7 +489,7 @@ export const HACKATHON_WINS: HackathonWin[] = [
       'Book Now, Plan Ahead & Flightflix planning modes',
       'Secured 2nd Prize and cash award',
     ],
-    tech: ['Next.js', 'React', 'TypeScript', 'FastAPI', 'Vercel', 'Render'],
+    tech: ['FastAPI', 'Vercel', 'Render'],
     accent: '#e98ae0',
     projectId: 'a-una-milla',
   },

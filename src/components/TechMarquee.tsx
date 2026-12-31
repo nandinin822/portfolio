@@ -10,7 +10,6 @@ const ITEMS = [
   'n8n & MAKE',
   'LANGCHAIN',
   'FASTAPI',
-  'NEXT.JS',
   'PYTHON',
   'OCR & DOCUMENT AI',
 ];
