@@ -93,7 +93,7 @@ export const ActionSearchBar: React.FC<ActionSearchBarProps> = ({
       },
       {
         id: 'nav-contact',
-        label: 'Contact Nandini',
+        label: 'Contact Nandani',
         description: 'Email, LinkedIn, GitHub & hiring inquiries',
         group: 'Jump To',
         icon: <Mail className="h-4 w-4 text-emerald-400" />,

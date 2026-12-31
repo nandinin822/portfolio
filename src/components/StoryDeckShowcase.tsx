@@ -119,7 +119,7 @@ export const StoryDeckShowcase: React.FC = () => {
       >
         <div className="pointer-events-none absolute -right-12 -top-12 h-56 w-56 rounded-full bg-violet-600/25 blur-3xl" />
         <p className="mb-auto font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-500">
-          Nandini Gayakwad
+          Nandani Gayakwad
         </p>
         <h3 className="text-5xl font-medium leading-[0.95] tracking-tighter text-zinc-200 sm:text-6xl">
           One

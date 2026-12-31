@@ -26,7 +26,7 @@ export interface ProjectItem {
 }
 
 export const PROFILE = {
-  name: 'Nandini Gayakwad',
+  name: 'Nandani Gayakwad',
   initials: 'NG',
   title: 'AI Automation Developer',
   headline: 'Building Intelligent AI Solutions That Make Work Smarter.',
@@ -373,7 +373,8 @@ export const SKILL_GROUPS = [
       'Mistral',
       'Groq',
       'HeyGen',
-      'ComfyUI & FLUX',
+      'DALL·E & FLUX',
+      'ComfyUI & Stable Diffusion',
     ],
   },
   {
@@ -381,11 +382,11 @@ export const SKILL_GROUPS = [
     color: '#10b981',
     items: [
       'Python',
-      'FastAPI',
-      'Flask',
-      'MongoDB Atlas',
-      'Pinecone',
-      'Qdrant',
+      'FastAPI & Flask',
+      'Next.js & React',
+      'TypeScript',
+      'MongoDB Atlas & SQL (Basic)',
+      'Pinecone & Qdrant',
       'FAISS & ChromaDB',
       'GCP, AWS & Azure',
       'Docker',
