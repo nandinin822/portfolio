@@ -304,7 +304,7 @@ export const EXPERIENCE = [
     highlights: ['Generative AI', 'AI Automation', 'RAG & Chatbots', 'AI Agents'],
   },
   {
-    role: 'AI Training (2 Months)',
+    role: 'AI Training (3 Months)',
     company: 'VKAPS IT Solutions Pvt. Ltd.',
     period: '1 Aug 2024 – Oct 2024',
     location: 'Indore, India',
@@ -314,7 +314,7 @@ export const EXPERIENCE = [
     highlights: ['LangChain', 'Prompt Engineering', 'FastAPI', 'Vector DBs'],
   },
   {
-    role: 'Python + AI Internship (Unpaid)',
+    role: 'Python + AI Internship',
     company: 'VKAPS IT Solutions Pvt. Ltd.',
     period: '20 Feb 2024 – 24 Jul 2024',
     location: 'Indore, India',
@@ -327,7 +327,7 @@ export const EXPERIENCE = [
     role: 'WordPress Developer',
     company: 'Heylex Media Pvt. Ltd.',
     period: '1 Jul 2023 – 20 Jul 2024',
-    location: 'Indore, India',
+    location: 'Bengaluru, India',
     current: false,
     description:
       'Built, customized, and maintained responsive WordPress websites and client digital experiences while simultaneously upskilling in Python & AI.',
@@ -341,7 +341,7 @@ export const EXPERIENCE = [
     current: false,
     description:
       'Started professional tech career developing responsive frontend interfaces and WordPress websites after transitioning from a B.Com background.',
-    highlights: ['Frontend', 'HTML / CSS', 'JavaScript', 'WordPress'],
+    highlights: ['Frontend', 'HTML / CSS', 'WordPress'],
   },
 ];
 
@@ -384,11 +384,11 @@ export const SKILL_GROUPS = [
       'Python',
       'FastAPI & Flask',
       'Next.js & React',
-      'TypeScript',
       'MongoDB Atlas & SQL (Basic)',
+      'CockroachDB',
       'Pinecone & Qdrant',
       'FAISS & ChromaDB',
-      'GCP, AWS & Azure',
+      'GCP, AWS (Basic) & Azure (Basic)',
       'Docker',
     ],
   },
